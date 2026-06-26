@@ -1,0 +1,22 @@
+{
+  "id": "ct-revive-amino",
+  "sku": "CT-RA-002",
+  "name": "CT Revive Amino",
+  "category": "Dinh dưỡng lá",
+  "audience": ["Nhà vườn", "Hợp tác xã"],
+  "activeIngredients": "Hồ sơ minh họa — cần thay bằng dữ liệu công bố chính thức",
+  "approvedClaims": [
+    "Bổ sung vào quy trình chăm sóc dinh dưỡng cây trồng",
+    "Phù hợp cho nội dung hướng dẫn sử dụng có kiểm duyệt"
+  ],
+  "forbiddenClaims": ["hồi phục tức thì", "cam kết năng suất", "không cần bảo hộ", "vô hại"],
+  "usageInstructions": "Tuân thủ liều lượng, thời điểm và phương pháp sử dụng ghi trên nhãn.",
+  "warnings": ["Không tự ý phối trộn; tham khảo cán bộ kỹ thuật khi cần kết hợp sản phẩm."],
+  "preHarvestInterval": "Theo nhãn sản phẩm được phê duyệt",
+  "hashtags": ["#DinhDuongLa", "#CTRevive"],
+  "status": "approved",
+  "approvedBy": "Bộ phận Kỹ thuật",
+  "approvedAt": "2026-06-20T02:30:00.000Z",
+  "assets": { "packshot": "/assets/products/ct-revive-amino.png", "logo": "", "technicalDocument": "Tài liệu mẫu nội bộ" },
+  "theme": { "start": "#184c3b", "end": "#c68c35", "accent": "#ffe4a8" }
+}

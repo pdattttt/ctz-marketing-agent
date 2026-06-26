@@ -1,0 +1,34 @@
+project_id = "ctz-marketing-agent"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:4174"
+additional_redirect_urls = ["http://127.0.0.1:4174"]
+
+[storage]
+enabled = true
+file_size_limit = "200MiB"
+
+[functions.ctz-oauth]
+verify_jwt = false
+
+[functions.ctz-publish]
+verify_jwt = true
+
+[functions.ctz-products]
+verify_jwt = true

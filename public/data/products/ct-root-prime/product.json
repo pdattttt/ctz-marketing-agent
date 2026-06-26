@@ -1,0 +1,22 @@
+{
+  "id": "ct-root-prime",
+  "sku": "CT-RP-001",
+  "name": "CT Root Prime",
+  "category": "Dinh dưỡng cây trồng",
+  "audience": ["Nhà vườn", "Đại lý vật tư nông nghiệp"],
+  "activeIngredients": "Hồ sơ minh họa — cần thay bằng dữ liệu công bố chính thức",
+  "approvedClaims": [
+    "Hỗ trợ bộ rễ trong chương trình chăm sóc cây trồng",
+    "Dạng chai thuận tiện cho việc bảo quản và sử dụng"
+  ],
+  "forbiddenClaims": ["cam kết 100%", "chữa khỏi", "an toàn tuyệt đối", "tốt nhất thị trường"],
+  "usageInstructions": "Sử dụng đúng hướng dẫn trên nhãn và tài liệu kỹ thuật đã được phê duyệt.",
+  "warnings": ["Đọc kỹ nhãn trước khi sử dụng; dùng đúng liều lượng và trang bị bảo hộ phù hợp."],
+  "preHarvestInterval": "Theo nhãn sản phẩm được phê duyệt",
+  "hashtags": ["#ChamSocBoRe", "#CTRootPrime"],
+  "status": "approved",
+  "approvedBy": "Bộ phận Kỹ thuật",
+  "approvedAt": "2026-06-20T02:00:00.000Z",
+  "assets": { "packshot": "/assets/products/ct-root-prime.png", "logo": "", "technicalDocument": "Tài liệu mẫu nội bộ" },
+  "theme": { "start": "#315c45", "end": "#9abf70", "accent": "#d8ff85" }
+}

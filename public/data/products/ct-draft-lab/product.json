@@ -1,0 +1,19 @@
+{
+  "id": "ct-draft-lab",
+  "sku": "CT-DRAFT-004",
+  "name": "Sản phẩm R&D — Chưa duyệt",
+  "category": "Mẫu thử",
+  "audience": [],
+  "activeIngredients": "",
+  "approvedClaims": [],
+  "forbiddenClaims": ["quảng bá", "đặt mua"],
+  "usageInstructions": "",
+  "warnings": ["Không sử dụng cho truyền thông bên ngoài."],
+  "preHarvestInterval": "",
+  "hashtags": [],
+  "status": "draft",
+  "approvedBy": "",
+  "approvedAt": "",
+  "assets": { "packshot": "", "logo": "", "technicalDocument": "" },
+  "theme": { "start": "#4b5058", "end": "#8b929d", "accent": "#e3e6ea" }
+}

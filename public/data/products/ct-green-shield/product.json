@@ -1,0 +1,22 @@
+{
+  "id": "ct-green-shield",
+  "sku": "CT-GS-003",
+  "name": "CT Green Shield",
+  "category": "Chăm sóc cây trồng",
+  "audience": ["Đại lý", "Nhà vườn chuyên nghiệp"],
+  "activeIngredients": "Hồ sơ minh họa — cần thay bằng dữ liệu công bố chính thức",
+  "approvedClaims": [
+    "Sản phẩm dùng trong quy trình chăm sóc cây trồng theo hướng dẫn kỹ thuật",
+    "Bao bì có thông tin truy xuất và hướng dẫn sử dụng"
+  ],
+  "forbiddenClaims": ["diệt sạch", "hiệu quả vĩnh viễn", "không độc", "số 1 Việt Nam"],
+  "usageInstructions": "Chỉ sử dụng cho đối tượng và phạm vi được ghi trên nhãn đã phê duyệt.",
+  "warnings": ["Bảo quản xa trẻ em, thực phẩm và nguồn nước; xử lý bao bì đúng quy định."],
+  "preHarvestInterval": "Theo nhãn sản phẩm được phê duyệt",
+  "hashtags": ["#ChamSocCayTrong", "#CTGreenShield"],
+  "status": "approved",
+  "approvedBy": "Bộ phận Kỹ thuật",
+  "approvedAt": "2026-06-21T01:00:00.000Z",
+  "assets": { "packshot": "/assets/products/ct-green-shield.png", "logo": "", "technicalDocument": "Tài liệu mẫu nội bộ" },
+  "theme": { "start": "#153f32", "end": "#5c9f68", "accent": "#bcf6c7" }
+}
